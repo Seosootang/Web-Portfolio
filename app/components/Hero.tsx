@@ -62,8 +62,8 @@ const Hero: React.FC<HeroProps> = ({ name, title, description }) => {
               />
             </div>
 
-                        {/* Social Media Buttons */}
-            <div className="flex space-x-4 mt-8">
+            {/* Social Media Buttons */}
+            <div className="flex space-x-4 mt-8 animate-slide-in-up">
               {/* Instagram */}
               <a
                 href="https://www.instagram.com/berrylab_"
@@ -114,7 +114,7 @@ const Hero: React.FC<HeroProps> = ({ name, title, description }) => {
           
           {/* Profile Image - Right Side */}
           <div className="flex justify-center lg:justify-end">
-            <div className="relative">
+            <div className="relative animate-slide-in-right">
               <div className="w-80 h-80 rounded-full border-4 border-yellow-400 overflow-hidden bg-neutral-800 shadow-2xl">
                 <img 
                   src="/assets/images/profile.jpg"
