@@ -8,6 +8,41 @@ import Footer from "./components/Footer";
 const projectsData = [
   {
     id: 1,
+    title: "Audit Learning System",
+    description: "Back-end Developer on a learning platform that helps accounting students learn auditing practices.",
+    longDescription:
+      "Audit Learning System is a web-based platform created to help accounting students learn auditing through interactive case studies, guided exercises, and automated assessments. I served as a Back-end Developer responsible for designing and implementing RESTful APIs, database schemas, authentication and role-based access, and integrations with the Inertia.js-driven React frontend. My work included building endpoints for course and assignment management, student progress tracking, practice simulations, and grading automation while ensuring performance, security, and data integrity. The application uses Laravel with Inertia for server-driven frontend rendering, React for interactive UI components, and Shadcn UI for consistent styling.",
+    technologies: ["Laravel", "Inertia.js", "React", "Shadcn UI", "MySQL", "PHP"],
+    image: "/assets/images/als.png",
+    features: [
+      "Interactive auditing case studies and guided exercises",
+      "Student progress tracking and performance dashboards",
+      "Course and assignment management for instructors",
+      "Authentication and role-based access (students, instructors)",
+      "Automated assessment and grading workflows",
+      "Responsive, accessible UI using Shadcn components",
+    ],
+  },
+  {
+    id: 2,
+    title: "Jaringwan",
+    description: "Back-end Developer building a corporate website and product management system.",
+    longDescription:
+      "Jaringwan is a website created to help our client showcase their company and manage their product catalog. I worked as the Back-end Developer, responsible for designing and implementing RESTful APIs, database schemas, authentication and role-based access control, product CRUD operations, and server-side validation. I also handled file uploads, image processing, and integrations needed by the admin dashboard. The backend was built with Laravel and Inertia to power a React-driven frontend; Shadcn UI was used for consistent styling. My focus was on data integrity, security, and making content management easy for non-technical staff.",
+    technologies: ["Laravel", "Inertia.js", "React", "Shadcn UI", "MySQL", "PHP"],
+    github: "",
+    image: "/assets/images/jaringwan.png",
+    features: [
+      "Company profile and about pages to showcase the client's business",
+      "Backend APIs for product management (create, read, update, delete)",
+      "Admin dashboard backend with role-based access and permissions",
+      "File upload and image handling for product assets",
+      "Server-side validation and secure authentication",
+      "SEO-friendly routing and reliable data handling",
+    ],
+  },
+  {
+    id: 3,
     title: "Anti-Hypertension Pakisaji Website",
     description: "Fullstack Developer role implementing patient CRUD and scheduled WhatsApp messaging.",
     longDescription:
@@ -24,7 +59,7 @@ const projectsData = [
     ],
   },
   {
-    id: 2,
+    id: 4,
     title: "Six Season Musical",
     description: "Fullstack Developer role building a website with authentication, product & category CRUD, and payment gateway integration.",
     longDescription:
@@ -42,7 +77,7 @@ const projectsData = [
     ],
   },
   {
-    id: 3,
+    id: 5,
     title: "Re-engineering Mayar",
     description: "Fullstack Developer role in a 4-person team implementing webinar CRUD, authentication, and payment gateway.",
     longDescription:
@@ -60,7 +95,7 @@ const projectsData = [
     ],
   },
   {
-    id: 4,
+    id: 6,
     title: "Ventela Barabai",
     description: "Front-end and Back-end Developer role using Flutter and Firebase in a 5-person team.",
     longDescription:
@@ -78,7 +113,7 @@ const projectsData = [
     ],
   },
   {
-    id: 5,
+    id: 7,
     title: "Sneaker Space",
     description: "Mobile e-commerce app for buying and selling a wide variety of sneakers.",
     longDescription:
@@ -89,7 +124,7 @@ const projectsData = [
     features: ["Product catalog with search and filtering", "Shopping cart, checkout, and secure payments", "Order tracking and push notifications", "User wishlists and favorites", "Seller/product management dashboard"],
   },
   {
-    id: 6,
+    id: 8,
     title: "SimuCourt",
     description: "Practicum website for the Faculty of Law (SimuCourt). Role: QA Tester",
     longDescription:
